@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sameer Hussain | Data Analyst Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080D1B;
+    color: white;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 9%;
+    background: #10182B;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #A78BFA;
+}
+
+nav a {
+    color: #D1D5E3;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #A78BFA;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 90px 12%;
+    background:
+    radial-gradient(circle at 80% 20%, #30235B, transparent 40%),
+    #080D1B;
+}
+
+.tag {
+    color: #A78BFA;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 72px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #A78BFA;
+}
+
+.hero h2 {
+    color: #C4B5FD;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #AEB8CC;
+}
+
+.btn {
+    display: inline-block;
+    background: #8B5CF6;
+    color: white;
+    padding: 12px 25px;
+    margin: 25px 10px 0 0;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #6D28D9;
+    transform: translateY(-4px);
+}
+
+.outline {
+    background: transparent;
+    border: 1px solid #8B5CF6;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.heading {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #A78BFA;
+}
+
+.about {
+    max-width: 750px;
+    text-align: center;
+    margin: auto;
+    color: #B4BED1;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #121B30;
+    padding: 28px;
+    border: 1px solid #27334C;
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #A78BFA;
+}
+
+.card h3 {
+    color: #C4B5FD;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #AEB8CC;
+    font-size: 14px;
+}
+
+.skill-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.project-number {
+    color: #A78BFA;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.contact {
+    background: #10182B;
+    text-align: center;
+}
+
+.contact p {
+    color: #B4BED1;
+}
+
+.contact a {
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #929BB0;
+    background: #080D1B;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">SAMEER.</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<header class="hero" id="home">
+
+    <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+    <h1>
+        Hi, I'm <span>Sameer Hussain</span>
+    </h1>
+
+    <h2>Aspiring Data Analyst</h2>
+
+    <p>
+        I am passionate about data analytics,
+        technology and problem solving.
+        I enjoy learning new tools and transforming
+        data into meaningful insights.
+    </p>
+
+    <div>
+        <a href="#projects" class="btn">
+            Explore Projects
+        </a>
+
+        <a href="#contact" class="btn outline">
+            Contact Me
+        </a>
+    </div>
+
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2 class="heading">
+        About <span>Me</span>
+    </h2>
+
+    <p class="about">
+        Hello! I'm Sameer Hussain, an aspiring Data Analyst.
+
+        I am developing my knowledge of Python, SQL,
+        Microsoft Excel and Power BI.
+
+        I am interested in exploring datasets,
+        identifying patterns and creating useful
+        visualizations.
+
+        My goal is to improve my technical skills
+        and build practical projects.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2 class="heading">
+        My <span>Skills</span>
+    </h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <div class="skill-icon">🐍</div>
+            <h3>Python</h3>
+            <p>Programming fundamentals and data analysis.</p>
+        </div>
+
+        <div class="card">
+            <div class="skill-icon">🗄️</div>
+            <h3>SQL</h3>
+            <p>Database queries and data exploration.</p>
+        </div>
+
+        <div class="card">
+            <div class="skill-icon">📊</div>
+            <h3>Microsoft Excel</h3>
+            <p>Spreadsheets, formulas and data organization.</p>
+        </div>
+
+        <div class="card">
+            <div class="skill-icon">📈</div>
+            <h3>Power BI</h3>
+            <p>Data visualization and dashboard learning.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <h2 class="heading">
+        My <span>Projects</span>
+    </h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <div class="project-number">PROJECT 01</div>
+            <h3>Python Data Analysis</h3>
+            <p>
+                Add your Python project details,
+                dataset and analysis results here.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 02</div>
+            <h3>SQL Data Exploration</h3>
+            <p>
+                Add your SQL database project
+                and queries here.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 03</div>
+            <h3>Excel Dashboard</h3>
+            <p>
+                Add your Excel reports and
+                data analysis work here.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 04</div>
+            <h3>Power BI Dashboard</h3>
+            <p>
+                Add your Power BI dashboard
+                screenshots and details here.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="heading">
+        Contact <span>Me</span>
+    </h2>
+
+    <p>
+        Interested in connecting?
+        Feel free to reach out!
+    </p>
+
+    <p>
+        Email: sameersheikh0013181@gmail.com
+    </p>
+
+    <a class="btn"
+       href="mailto:sameersheikh0013181@gmail.com">
+       Email Me
+    </a>
+
+    <a class="btn"
+       href="https://www.linkedin.com/in/sameer-sheikh-b44192367/"
+       target="_blank" rel="noopener">
+       LinkedIn
+    </a>
+
+    <a class="btn"
+       href="https://github.com/sameersheikh0013181-ux"
+       target="_blank" rel="noopener">
+       GitHub
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Sameer Hussain | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
